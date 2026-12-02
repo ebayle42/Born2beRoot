@@ -105,10 +105,10 @@ I used VirtualBox, because it is the tool required by the subject on a compatibl
 
 ### Connecting with SSH from the host
 
-In VirtualBox, go to Settings → Network → Adapter 1 (NAT) → Port Forwarding, and add a rule from host port `4243` to guest port `4242`. Then run, from the host:
+In VirtualBox, go to Settings → Network → Adapter 1 (NAT) → Port Forwarding, and add a rule from host port `4242` to guest port `4242`. Then run, from the host:
 
 ```bash
-ssh ebayle@localhost -p 4243
+ssh ebayle@localhost -p 4242
 ```
 
 ### Useful checks
